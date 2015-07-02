@@ -1,4 +1,4 @@
-# Documentation
+## Documentation
 
 Welcome to the StraightJS wiki!
 
